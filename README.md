@@ -49,6 +49,7 @@
 * **השולח (Sender):** הבט בשדה `From`. שם התצוגה מתחזה למחלקת הנהלת חשבונות/תשלומים, אך השאלה מבקשת את **כתובת הדוא"ל האמיתית** שבתוך הסוגריים המשולשים `< >`. פתח עוד כמה הודעות ותראה שזו אותה כתובת בכולן — שולח אחד, מטרות רבות. העתק אותה במדויק, כולל אותיות גדולות וקטנות (Case-sensitive).
 
 ![הודעת Quote for Services Rendered ב-Thunderbird](./images/01-quote-email.png)
+<img width="1847" height="692" alt="image" src="https://github.com/user-attachments/assets/8e8e938a-3545-415a-82aa-f07a78c1b693" />
 
 ---
 
